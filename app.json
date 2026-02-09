@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "MITRA",
+    "slug": "mitra",
+    "scheme": "mitra",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "updates": {
+      "enabled": false
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
